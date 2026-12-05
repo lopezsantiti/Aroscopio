@@ -733,7 +733,12 @@
   "local": "Hawks",
   "visitante": "76ers",
   "probLocal": 63,
-  "guardado": "2026-12-04T21:35:54.398Z"
+  "guardado": "2026-12-04T21:35:54.398Z",
+  "resultado": {
+   "local": 107,
+   "visitante": 98
+  },
+  "acierto": true
  },
  {
   "id": 24974480,
@@ -741,6 +746,27 @@
   "local": "Mavericks",
   "visitante": "Spurs",
   "probLocal": 31,
-  "guardado": "2026-12-04T21:35:54.398Z"
+  "guardado": "2026-12-04T21:35:54.398Z",
+  "resultado": {
+   "local": 122,
+   "visitante": 129
+  },
+  "acierto": true
+ },
+ {
+  "id": 24974481,
+  "fecha": "2026-12-05",
+  "local": "Pistons",
+  "visitante": "Celtics",
+  "probLocal": 62,
+  "guardado": "2026-12-05T21:24:27.372Z"
+ },
+ {
+  "id": 24974482,
+  "fecha": "2026-12-05",
+  "local": "Trail Blazers",
+  "visitante": "Grizzlies",
+  "probLocal": 76,
+  "guardado": "2026-12-05T21:24:27.372Z"
  }
 ]
