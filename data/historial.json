@@ -856,5 +856,21 @@
    "visitante": 102
   },
   "acierto": true
+ },
+ {
+  "id": 25173183,
+  "fecha": "2026-12-08",
+  "local": "Hawks",
+  "visitante": "Celtics",
+  "probLocal": 52,
+  "guardado": "2026-12-09T00:13:50.201Z"
+ },
+ {
+  "id": 25175305,
+  "fecha": "2026-12-08",
+  "local": "Grizzlies",
+  "visitante": "Spurs",
+  "probLocal": 38,
+  "guardado": "2026-12-09T00:13:50.201Z"
  }
 ]
