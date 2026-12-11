@@ -882,5 +882,13 @@
    "visitante": 109
   },
   "acierto": true
+ },
+ {
+  "id": 25248214,
+  "fecha": "2026-12-11",
+  "local": "Celtics",
+  "visitante": "Spurs",
+  "probLocal": 59,
+  "guardado": "2026-12-11T06:44:06.174Z"
  }
 ]
