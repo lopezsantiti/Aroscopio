@@ -1526,7 +1526,12 @@
   "local": "Nets",
   "visitante": "Wizards",
   "probLocal": 69,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 105,
+   "visitante": 102
+  },
+  "acierto": true
  },
  {
   "id": 21718312,
@@ -1534,7 +1539,12 @@
   "local": "Raptors",
   "visitante": "Rockets",
   "probLocal": 41,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 108,
+   "visitante": 106
+  },
+  "acierto": false
  },
  {
   "id": 21718313,
@@ -1542,7 +1552,12 @@
   "local": "Grizzlies",
   "visitante": "Suns",
   "probLocal": 64,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 96,
+   "visitante": 105
+  },
+  "acierto": false
  },
  {
   "id": 21718314,
@@ -1550,7 +1565,12 @@
   "local": "Cavaliers",
   "visitante": "Jazz",
   "probLocal": 80,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 119,
+   "visitante": 115
+  },
+  "acierto": true
  },
  {
   "id": 21718315,
@@ -1558,7 +1578,12 @@
   "local": "Heat",
   "visitante": "Kings",
   "probLocal": 90,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 119,
+   "visitante": 107
+  },
+  "acierto": true
  },
  {
   "id": 21718316,
@@ -1566,7 +1591,12 @@
   "local": "Hawks",
   "visitante": "Thunder",
   "probLocal": 60,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 110,
+   "visitante": 120
+  },
+  "acierto": false
  },
  {
   "id": 21718317,
@@ -1574,7 +1604,12 @@
   "local": "Pelicans",
   "visitante": "Spurs",
   "probLocal": 18,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 96,
+   "visitante": 109
+  },
+  "acierto": true
  },
  {
   "id": 21718318,
@@ -1582,7 +1617,12 @@
   "local": "Celtics",
   "visitante": "Pistons",
   "probLocal": 77,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 118,
+   "visitante": 115
+  },
+  "acierto": true
  },
  {
   "id": 21718319,
@@ -1590,7 +1630,12 @@
   "local": "Bucks",
   "visitante": "Warriors",
   "probLocal": 42,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 101,
+   "visitante": 116
+  },
+  "acierto": true
  },
  {
   "id": 21718320,
@@ -1598,6 +1643,91 @@
   "local": "Clippers",
   "visitante": "Pacers",
   "probLocal": 56,
-  "guardado": "2026-12-20T17:53:55.836Z"
+  "guardado": "2026-12-20T17:53:55.836Z",
+  "resultado": {
+   "local": 124,
+   "visitante": 132
+  },
+  "acierto": false
+ },
+ {
+  "id": 21718321,
+  "fecha": "2026-12-21",
+  "local": "Hornets",
+  "visitante": "76ers",
+  "probLocal": 54,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718322,
+  "fecha": "2026-12-21",
+  "local": "Cavaliers",
+  "visitante": "Knicks",
+  "probLocal": 41,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718324,
+  "fecha": "2026-12-21",
+  "local": "Magic",
+  "visitante": "Kings",
+  "probLocal": 90,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718325,
+  "fecha": "2026-12-21",
+  "local": "Nets",
+  "visitante": "Trail Blazers",
+  "probLocal": 35,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718326,
+  "fecha": "2026-12-21",
+  "local": "Heat",
+  "visitante": "Bulls",
+  "probLocal": 76,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718327,
+  "fecha": "2026-12-21",
+  "local": "Timberwolves",
+  "visitante": "Suns",
+  "probLocal": 78,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718328,
+  "fecha": "2026-12-21",
+  "local": "Pelicans",
+  "visitante": "Grizzlies",
+  "probLocal": 42,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718329,
+  "fecha": "2026-12-21",
+  "local": "Spurs",
+  "visitante": "Bucks",
+  "probLocal": 95,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718330,
+  "fecha": "2026-12-21",
+  "local": "Lakers",
+  "visitante": "Pacers",
+  "probLocal": 87,
+  "guardado": "2026-12-21T21:47:17.083Z"
+ },
+ {
+  "id": 21718331,
+  "fecha": "2026-12-21",
+  "local": "Clippers",
+  "visitante": "Nuggets",
+  "probLocal": 39,
+  "guardado": "2026-12-21T21:47:17.083Z"
  }
 ]
