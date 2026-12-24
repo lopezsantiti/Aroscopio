@@ -1825,7 +1825,12 @@
   "local": "Hawks",
   "visitante": "Pistons",
   "probLocal": 65,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 129,
+   "visitante": 102
+  },
+  "acierto": true
  },
  {
   "id": 21718336,
@@ -1833,7 +1838,12 @@
   "local": "Magic",
   "visitante": "Hornets",
   "probLocal": 74,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 114,
+   "visitante": 129
+  },
+  "acierto": false
  },
  {
   "id": 21718337,
@@ -1841,7 +1851,12 @@
   "local": "Wizards",
   "visitante": "Cavaliers",
   "probLocal": 36,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 112,
+   "visitante": 125
+  },
+  "acierto": true
  },
  {
   "id": 21718338,
@@ -1849,7 +1864,12 @@
   "local": "Celtics",
   "visitante": "Trail Blazers",
   "probLocal": 83,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 107,
+   "visitante": 104
+  },
+  "acierto": true
  },
  {
   "id": 21718339,
@@ -1857,7 +1877,12 @@
   "local": "Nets",
   "visitante": "Spurs",
   "probLocal": 22,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 90,
+   "visitante": 94
+  },
+  "acierto": true
  },
  {
   "id": 21718340,
@@ -1865,7 +1890,12 @@
   "local": "Heat",
   "visitante": "Bulls",
   "probLocal": 81,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 110,
+   "visitante": 143
+  },
+  "acierto": false
  },
  {
   "id": 21718341,
@@ -1873,7 +1903,12 @@
   "local": "Knicks",
   "visitante": "Jazz",
   "probLocal": 89,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 114,
+   "visitante": 127
+  },
+  "acierto": false
  },
  {
   "id": 21718342,
@@ -1881,7 +1916,12 @@
   "local": "76ers",
   "visitante": "Rockets",
   "probLocal": 46,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 97,
+   "visitante": 124
+  },
+  "acierto": true
  },
  {
   "id": 21718343,
@@ -1889,7 +1929,12 @@
   "local": "Grizzlies",
   "visitante": "Raptors",
   "probLocal": 72,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 141,
+   "visitante": 104
+  },
+  "acierto": true
  },
  {
   "id": 21718344,
@@ -1897,7 +1942,12 @@
   "local": "Bucks",
   "visitante": "Timberwolves",
   "probLocal": 25,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 96,
+   "visitante": 104
+  },
+  "acierto": true
  },
  {
   "id": 21718345,
@@ -1905,7 +1955,12 @@
   "local": "Pelicans",
   "visitante": "Thunder",
   "probLocal": 36,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 98,
+   "visitante": 108
+  },
+  "acierto": true
  },
  {
   "id": 21718346,
@@ -1913,7 +1968,12 @@
   "local": "Suns",
   "visitante": "Pacers",
   "probLocal": 73,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 82,
+   "visitante": 111
+  },
+  "acierto": false
  },
  {
   "id": 21718347,
@@ -1921,7 +1981,12 @@
   "local": "Lakers",
   "visitante": "Nuggets",
   "probLocal": 77,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 110,
+   "visitante": 132
+  },
+  "acierto": false
  },
  {
   "id": 21718348,
@@ -1929,7 +1994,12 @@
   "local": "Kings",
   "visitante": "Mavericks",
   "probLocal": 37,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 111,
+   "visitante": 117
+  },
+  "acierto": true
  },
  {
   "id": 21718349,
@@ -1937,6 +2007,11 @@
   "local": "Clippers",
   "visitante": "Warriors",
   "probLocal": 55,
-  "guardado": "2026-12-23T19:42:52.379Z"
+  "guardado": "2026-12-23T19:42:52.379Z",
+  "resultado": {
+   "local": 114,
+   "visitante": 109
+  },
+  "acierto": true
  }
 ]
