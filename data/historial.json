@@ -2013,5 +2013,37 @@
    "visitante": 109
   },
   "acierto": true
+ },
+ {
+  "id": 21717865,
+  "fecha": "2026-12-25",
+  "local": "Celtics",
+  "visitante": "Heat",
+  "probLocal": 83,
+  "guardado": "2026-12-25T19:26:00.916Z"
+ },
+ {
+  "id": 21717866,
+  "fecha": "2026-12-25",
+  "local": "Lakers",
+  "visitante": "76ers",
+  "probLocal": 78,
+  "guardado": "2026-12-25T19:26:00.916Z"
+ },
+ {
+  "id": 21717867,
+  "fecha": "2026-12-25",
+  "local": "Timberwolves",
+  "visitante": "Thunder",
+  "probLocal": 66,
+  "guardado": "2026-12-25T19:26:00.916Z"
+ },
+ {
+  "id": 21717868,
+  "fecha": "2026-12-25",
+  "local": "Warriors",
+  "visitante": "Nuggets",
+  "probLocal": 49,
+  "guardado": "2026-12-25T19:26:00.916Z"
  }
 ]
