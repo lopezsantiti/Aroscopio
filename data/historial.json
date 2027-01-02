@@ -2644,7 +2644,12 @@
   "local": "Wizards",
   "visitante": "Spurs",
   "probLocal": 18,
-  "guardado": "2027-01-01T20:59:05.170Z"
+  "guardado": "2027-01-01T20:59:05.170Z",
+  "resultado": {
+   "local": 101,
+   "visitante": 120
+  },
+  "acierto": true
  },
  {
   "id": 21718408,
@@ -2652,7 +2657,12 @@
   "local": "Pistons",
   "visitante": "Magic",
   "probLocal": 76,
-  "guardado": "2027-01-01T20:59:05.170Z"
+  "guardado": "2027-01-01T20:59:05.170Z",
+  "resultado": {
+   "local": 119,
+   "visitante": 104
+  },
+  "acierto": true
  },
  {
   "id": 21718409,
@@ -2660,7 +2670,12 @@
   "local": "Raptors",
   "visitante": "Clippers",
   "probLocal": 82,
-  "guardado": "2027-01-01T20:59:05.170Z"
+  "guardado": "2027-01-01T20:59:05.170Z",
+  "resultado": {
+   "local": 130,
+   "visitante": 95
+  },
+  "acierto": true
  },
  {
   "id": 21718410,
@@ -2668,7 +2683,12 @@
   "local": "Bucks",
   "visitante": "76ers",
   "probLocal": 25,
-  "guardado": "2027-01-01T20:59:05.170Z"
+  "guardado": "2027-01-01T20:59:05.170Z",
+  "resultado": {
+   "local": 101,
+   "visitante": 113
+  },
+  "acierto": true
  },
  {
   "id": 21718411,
@@ -2676,7 +2696,12 @@
   "local": "Rockets",
   "visitante": "Mavericks",
   "probLocal": 74,
-  "guardado": "2027-01-01T20:59:05.170Z"
+  "guardado": "2027-01-01T20:59:05.170Z",
+  "resultado": {
+   "local": 104,
+   "visitante": 114
+  },
+  "acierto": false
  },
  {
   "id": 21718412,
@@ -2684,6 +2709,83 @@
   "local": "Jazz",
   "visitante": "Celtics",
   "probLocal": 19,
-  "guardado": "2027-01-01T20:59:05.170Z"
+  "guardado": "2027-01-01T20:59:05.170Z",
+  "resultado": {
+   "local": 107,
+   "visitante": 121
+  },
+  "acierto": true
+ },
+ {
+  "id": 21718415,
+  "fecha": "2027-01-02",
+  "local": "Nuggets",
+  "visitante": "Knicks",
+  "probLocal": 67,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718416,
+  "fecha": "2027-01-02",
+  "local": "Pacers",
+  "visitante": "Timberwolves",
+  "probLocal": 49,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718417,
+  "fecha": "2027-01-02",
+  "local": "Pelicans",
+  "visitante": "Heat",
+  "probLocal": 38,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718418,
+  "fecha": "2027-01-02",
+  "local": "Hawks",
+  "visitante": "Mavericks",
+  "probLocal": 71,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718420,
+  "fecha": "2027-01-02",
+  "local": "Bulls",
+  "visitante": "Lakers",
+  "probLocal": 44,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718421,
+  "fecha": "2027-01-02",
+  "local": "Thunder",
+  "visitante": "Jazz",
+  "probLocal": 90,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718422,
+  "fecha": "2027-01-02",
+  "local": "Warriors",
+  "visitante": "Nets",
+  "probLocal": 71,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718423,
+  "fecha": "2027-01-02",
+  "local": "Suns",
+  "visitante": "Kings",
+  "probLocal": 90,
+  "guardado": "2027-01-02T19:03:44.927Z"
+ },
+ {
+  "id": 21718424,
+  "fecha": "2027-01-02",
+  "local": "Trail Blazers",
+  "visitante": "Celtics",
+  "probLocal": 39,
+  "guardado": "2027-01-02T19:03:44.927Z"
  }
 ]
